@@ -44,8 +44,8 @@ const steps = [
     id: "welcome",
     kicker: "",
     title: "Willkommen am Messestand",
-    mood: "Cari ist bereit.",
-    speech: "Schön, dass du da bist. Lass uns das Formular asufüllen!",
+    mood: "Ich bin Cari, digitale Assistenz der Pflegeschule",
+    speech: "Schön, dass du da bist!",
     prompt: "Jetzt Beratungstermin anfragen",
     type: "intro",
     nextLabel: "Start"
