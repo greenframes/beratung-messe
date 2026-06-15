@@ -55,7 +55,7 @@ const steps = [
     kicker: "Kontaktdaten",
     title: "Wie heißt du?",
     mood: "Erster Kontakt.",
-    speech: "Wir starten einfach: Vorname und Nachname reichen für diesen Punkt.",
+    speech: "Vorname und Nachname reichen für diesen Punkt.",
     prompt: "Bitte gib deinen Namen ein.",
     type: "fields",
     fields: [
@@ -67,7 +67,7 @@ const steps = [
     id: "contact",
     kicker: "Kontakt",
     title: "Wie erreichen wir dich?",
-    mood: "Fast wie Chatten.",
+    mood: "ganz schön was los hier.",
     speech: "Telefon oder E-Mail reichen, am besten natürlich beides.",
     prompt: "Trage deine Telefonnummer und E-Mail-Adresse ein.",
     type: "fields",
@@ -83,7 +83,7 @@ const steps = [
     kicker: "Adresse",
     title: "Wo wohnst du?",
     mood: "Ich sortiere die Zeilen.",
-    speech: "Die Adresse kommt später sauber in den Beratungsbogen.",
+    speech: "Die Adresse erscheint später auf deinem Beratungsbogen",
     prompt: "Bitte ergänze deine Adresse.",
     type: "fields",
     fields: [
